@@ -1,0 +1,326 @@
+{
+ "SConsole.CONST::.cctor": {
+  "100": "控制",
+  "101": "通信接口",
+  "102": "连接",
+  "103": "视频墙",
+  "104": "诊断",
+  "105": "网络适配器",
+  "106": "USB 线连接安卓设备 ",
+  "107": "USB 线连接 iOS 设备 ",
+  "109": "局域网 ",
+  "110": "历史设备 (已断开连接)",
+  "112": "未分配",
+  "113": "不兼容的软件产品",
+  "114": "系统信息",
+  "115": "已安装的安全产品",
+  "201": "!!! 注意 - 安卓 USB 线兼容性 !!!\r\n \r\n开启会禁用其他 USB 线应用程序！\r\n关闭后可重新启用其他应用程序！\r\n \r\n受影响的应用程序：\r\n- 通过 USB 的文件传输\r\n- 联想 SmartConnect（USB）\r\n- 联想 LINK（USB）\r\n- Duet Display（USB）\r\n- Super Display（USB）\r\n等。\r\n \r\n如果出现安卓 USB 连接问题：\r\n- 慢慢拔插 USB 线数次。\r\n- 重启安卓移动设备。\r\n- 重启 Windows 电脑。",
+  "202": "如果出现 iOS USB 线问题：\r\n- 请尝试使用苹果原装 USB 线。",
+  "1": "datronicsoft Technology GmbH",
+  "96": "视频墙模式",
+  "111": "视频墙",
+  "197": "三星手机 USB 驱动",
+  "200": " 当前已安装。\r\nspacedesk 安卓 USB 连接将无法正常工作。\r\n修复方法：\r\n- 在 Windows 设置 > 应用中卸载“三星手机 USB 驱动”。\r\n- 重启主控电脑。\r\n- 通过安装程序或 Windows 设置 > 应用修复 spacedesk。",
+  "203": "Apple Mobile Device 服务已停止。\r\n请在 Windows“服务”桌面应用中启动它。",
+  "204": "Apple Mobile Device 进程已停止。\r\n请打开 iTunes 或 Windows 版“Apple 设备”应用。",
+  "205": "Apple Mobile Device 服务/进程未运行。\r\n请下载并安装 iTunes 或 Windows 版“Apple 设备”应用。"
+ },
+ "spacedeskConsole.SCClient::InfoGet": {
+  "10": "局域网",
+  "14": "免费",
+  "16": "非商用",
+  "7": "RGB（无压缩）"
+ },
+ "spacedeskConsole.SCRightPanelControl::BtnExportSettings_Click": {
+  "0": "选择要保存导出的注册表的位置。",
+  "2": "导出文件位置: "
+ },
+ "spacedeskConsole.SCRightPanelControl::BtnClearspacedeskSettings_Click": {
+  "0": "此操作将删除所有 spacedesk 连接设置。\n你想继续吗？",
+  "1": "清除spacedesk设置"
+ },
+ "spacedeskConsole.SCRightPanelControl::BtnClearAllDisplaySettings_Click": {
+  "0": "此操作将删除所有 Windows 显示设置。\n你想继续吗？",
+  "1": "清除所有 Windows 显示设置"
+ },
+ "spacedeskConsole.SCRightPanelDiagnostics::Load": {
+  "0": "\n1. 下载 DebugView。\r\n2. 勾选“诊断收集”复选框。\r\n3. 重现问题（例如连接 spacedesk 查看器应用）。\r\n4. 取消勾选“诊断收集”复选框。\r\n5. 点击“保存所有信息”按钮（这可能需要一些时间）。\r\n6. 将包含日志的文件夹压缩/打包，\r\n   然后发送到 spacedesk 支持论坛 https://www.spacedesk.net/support-forum/"
+ },
+ "spacedeskConsole.SCRightPanelDiagnostics::BtnDownloadDebugView_Click": {
+  "1": "诊断信息",
+  "0": "诊断模式已开启。\n请先将其关闭。"
+ },
+ "spacedeskConsole.SCRightPanelDiagnostics::BtnSaveAllDiagInfo_Click": {
+  "1": "诊断信息",
+  "2": "spacedesk 控制台正在以管理员身份重启...",
+  "3": "选择你想要保存诊断信息的位置。",
+  "5": "运行时诊断文件将保存在 ",
+  "6": "保存所有诊断日志, 这可能需要一段时间...",
+  "0": "诊断模式仍处于开启状态。\n请先将其关闭。"
+ },
+ "spacedeskConsole.SCRightPanelDiagnostics::PrivateDiagnosticsPageLoad": {
+  "0": "可用",
+  "1": "不可用"
+ },
+ "spacedeskConsole.SCRightPanelIncompatibleProducts::Load": {
+  "0": "如果您的机器上存在任何这些产品，请卸载/删除然后重新启动。",
+  "1": "如果您的机器上启用/安装了此产品，请禁用/卸载它。",
+  "2": "状态: 正在运行"
+ },
+ "spacedeskConsole.SCRightPanelIncompatibleProducts::PrivateUninstall": {
+  "1": "请重新启动以应用更改。",
+  "2": "卸载不兼容的产品"
+ },
+ "spacedeskConsole.SCRightPanelCommunicationInterface::NetworkInterfaceStatusUpdate_": {
+  "1": "活动连接数: "
+ },
+ "spacedeskConsole.SCTreeViewManager::PrivateUpdateNetworkAdapterLeaf": {
+  "0": " （不可用）",
+  "1": " (关闭)",
+  "2": " (打开)"
+ },
+ "spacedeskConsole.SCTreeViewManager::PrivateVideowallTreeItemStatusUpdate": {
+  "0": " (关闭)",
+  "1": " (打开)"
+ },
+ "spacedeskConsole.SCTreeViewManager::PrivateDiagnosticsTreeItemStatusUpdate": {
+  "0": " (关闭)",
+  "1": " (打开)"
+ },
+ "spacedeskConsole.SCTreeViewManager::PrivateTreeviewItemCountConnectedSet": {
+  "1": " 已连接)",
+  "3": " 已连接)"
+ },
+ "spacedeskConsole.SCUtil::spacedeskLegacyDriverInfoGet": {
+  "0": "\nspacedesk 驱动\n------------------------- \n",
+  "1": "未找到！",
+  "2": "驱动名称: ",
+  "5": "描述: ",
+  "39": "描述: ",
+  "7": "版本: ",
+  "41": "版本: ",
+  "9": "正在运行",
+  "10": "已停止",
+  "11": "正在停止",
+  "12": "正在启动",
+  "13": "正在启动",
+  "14": "正在暂停",
+  "15": "已暂停",
+  "18": "内核驱动",
+  "19": "文件系统驱动",
+  "20": "适配器",
+  "21": "识别器驱动",
+  "22": "Win32 独立进程",
+  "23": "Win32 共享进程",
+  "24": "交互式进程",
+  "25": "服务类型: ",
+  "27": "启动",
+  "28": "系统",
+  "29": "自动",
+  "30": "手动",
+  "31": "已禁用",
+  "32": "启动类型: ",
+  "16": "状态: ",
+  "34": "状态: ",
+  "44": "状态: ",
+  "36": "\n驱动名称: ",
+  "43": "状态: 已找到 \n"
+ },
+ "spacedeskConsole.SCUtil::ErrorCodeToString": {
+  "0": "此设备工作正常。",
+  "1": "此设备配置不正确（代码 1）",
+  "2": "此设备的驱动程序可能已损坏，或者您的系统可能内存或其他资源不足（代码 3）",
+  "3": "Windows 无法识别此硬件，因为它没有有效的硬件识别号。 如需帮助，请联系硬件制造商（代码 9）",
+  "4": "此设备无法启动。 尝试升级此设备的设备驱动程序（代码 10）",
+  "5": "此设备找不到足够的可用资源。 如果要使用此设备，则需要禁用此系统上的其他设备之一（代码 12）",
+  "6": "在您重新启动计算机之前，此设备无法正常工作。 要立即重新启动计算机，请单击重新启动计算机（代码 14）",
+  "7": "Windows 无法识别此设备使用的所有资源。 要为此设备指定其他资源，请单击资源选项卡并填写缺少的设置。 检查您的硬件文档以了解要使用的设置（代码 16）",
+  "8": "重新安装此设备的驱动程序（代码 18）",
+  "9": "Windows 无法启动此硬件设备，因为其配置信息（在注册表中）不完整或已损坏（代码 19）",
+  "10": "Windows 正在删除此设备（代码 21）",
+  "11": "用户在设备管理器中禁用了设备（代码 22）",
+  "12": "此设备不存在、无法正常工作或未安装所有驱动程序（代码 24）",
+  "13": "未安装此设备的驱动程序（代码 28）",
+  "14": "此设备已禁用，因为设备的固件未为其提供所需的资源（代码 29）",
+  "15": "此设备无法正常工作，因为 Windows 无法加载此设备所需的驱动程序（代码 31）",
+  "16": "此设备无法正常工作，因为 Windows 无法加载此设备所需的驱动程序（代码 31）",
+  "17": "Windows 无法确定此设备需要哪些资源（代码 33）",
+  "18": "Windows 无法确定此设备的设置。 请查阅该设备随附的文档并使用“资源”选项卡来设置配置（代码 34）",
+  "19": "您计算机的系统固件没有包含足够的信息来正确配置和使用此设备。 要使用此设备，请联系您的计算机制造商以获取固件或 BIOS 更新（代码 35）",
+  "20": "此设备正在请求 PCI 中断，但配置为 ISA 中断（反之亦然）。 请使用计算机的系统设置程序重新配置此设备的中断（代码 36）",
+  "21": "Windows 无法初始化此硬件的设备驱动程序（代码 37）",
+  "22": "Windows 无法加载此硬件的设备驱动程序，因为设备驱动程序的先前实例仍在内存中（代码 38）",
+  "23": "Windows 无法加载此硬件的设备驱动程序。 驱动程序可能已损坏或丢失（代码 39）",
+  "24": "Windows 无法访问此硬件，因为它在注册表中的服务密钥信息丢失或记录不正确（代码 40）",
+  "25": "Windows 已成功加载此硬件的设备驱动程序，但找不到该硬件设备（代码 41）",
+  "26": "Windows 无法加载此硬件的设备驱动程序，因为系统中已存在重复的设备（代码 42）",
+  "27": "Windows 已停止此设备，因为它报告了问题（代码 43）",
+  "28": "应用程序或服务已关闭此硬件设备（代码 44）",
+  "29": "目前，此硬件设备未连接到电脑。若要解决此问题，请将此硬件设备重新连接到计算机（代码 45）",
+  "30": "Windows 无法访问此硬件设备，因为操作系统正在关闭。 下次启动计算机时，硬件设备应该可以正常工作（代码 46）",
+  "31": "Windows 无法使用此硬件设备，因为它已准备好安全删除，但尚未从计算机中删除。 要解决此问题，请从您的计算机上拔下此设备，然后重新插入（代码 47）",
+  "32": "此设备的软件已被阻止启动，因为已知它存在与 Windows 相关的问题。 请与硬件供应商联系以获取新驱动程序（代码 48）",
+  "33": "Windows 无法启动新的硬件设备，因为系统配置单元太大（超过注册表大小限制）（代码 49）",
+  "34": "Windows 无法应用此设备的所有属性。 设备属性可能包括描述设备功能和设置（例如安全设置）的信息。 要解决此问题，您可以尝试重新安装此设备。 但是，我们建议您联系硬件制造商以获取新的驱动程序（代码 50）",
+  "35": "此设备当前正在等待另一台设备或一组设备启动（代码 51）",
+  "36": "Windows 无法验证此设备所需驱动程序的数字签名。 最近的硬件或软件更改可能安装了签名不正确或损坏的文件，或者可能是来自未知来源的恶意软件（代码 52）",
+  "37": "此设备已保留供 Windows 内核调试器在此引导会话期间使用（代码 53）",
+  "38": "此设备发生故障，正在重置（代码 54）",
+  "39": "未知错误代码"
+ },
+ "spacedeskConsole.SCUtilRegistry::ExportSettings": {
+  "3": "导出spacedesk连接设置"
+ },
+ "spacedeskConsole.SCWmiQuery::OperatingSystemInfo": {
+  "2": "计算机名称: ",
+  "5": "操作系统: ",
+  "8": "体系结构: ",
+  "11": "内部版本号: ",
+  "18": "语言: ",
+  "20": "系统目录: "
+ },
+ "spacedeskConsole.SCWmiQuery::spacedeskDeviceDriverInfo": {
+  "6": "\n驱动名称 : ",
+  "10": "版本: ",
+  "13": "版本: ",
+  "17": "版本: ",
+  "21": "版本: ",
+  "24": "设备 ID : ",
+  "27": "状态 : ",
+  "30": "错误代码 : ",
+  "36": "服务 : ",
+  "40": "硬件ID["
+ },
+ "spacedeskConsole.MainWindow::MVCViewUpdate": {
+  "0": "服务器: 正在切换...",
+  "1": "服务器: 已开启（空闲）",
+  "2": "服务器: 已开启（已连接）",
+  "3": "服务器: 已关闭"
+ },
+ "spacedeskConsole.MainWindow::<StatusBarUpdate>b__26_0": {
+  "0": "USB 安卓:关",
+  "1": "USB 安卓:开",
+  "2": "USB iOS:关",
+  "3": "USB iOS:开",
+  "4": "视频墙:已关闭",
+  "5": "视频墙:已开启",
+  "6": "诊断:已关闭",
+  "8": "诊断:已关闭",
+  "7": "诊断:已开启",
+  "9": " (免费版到期: "
+ },
+ "spacedeskConsole.SCTreeViewManager::<PrivateAndroidUsbDriverStatusUpdate>b__60_0": {
+  "0": "（不可用）",
+  "1": "(未开启)",
+  "2": "(已启用)"
+ },
+ "spacedeskConsole.SCTreeViewManager::<PrivateiOSUsbCableDriverUpdate>b__61_0": {
+  "0": "（不可用）",
+  "1": "(未开启)",
+  "2": "(已开启)"
+ },
+ "spacedeskConsole.SCDlgDownloader::DownloadComplete": {
+  "1": "\n下载完成",
+  "0": "spacedesk 下载完成"
+ },
+ "spacedeskConsole.SCDlgDownloader::BtnDownloadAction_Click": {
+  "1": "下载文件已保存到:\n\t"
+ },
+ "spacedeskConsole.SCSettings::spacedeskDisconnectReasonStringGet": {
+  "0": "正常断开连接",
+  "3": "正常断开连接"
+ },
+ "spacedeskConsole.SCRightPanelConnections::PrivateClientStatisticsUpdate": {
+  "1": "连接中",
+  "8": "连接中"
+ },
+ "spacedeskConsole.SCRightPanelControl::TbConnectionLossDelay_KeyDown": {
+  "0": "设置：连接丢失延迟： "
+ },
+ "spacedeskConsole.SCRightPanelControl::TbConnectionCloseDelay_KeyDown": {
+  "0": "设置：视频墙断开 / 连接关闭延迟： "
+ },
+ "spacedeskConsole.SCRightPanelControl::CBServerStartType_PreviewMouseLeftButtonDown": {
+  "0": "修改“开机自动启动”设置需要管理员权限。\n如同意以管理员身份重启 spacedesk 驱动控制台，请点击“是”。"
+ },
+ "spacedeskConsole.SCRightPanelDiagnostics::PrivateRestartAsAdministrator": {
+  "0": "诊断收集需要管理员权限才能收集完整日志（含 DUMP 文件）。 \n如同意以管理员身份重启 spacedesk 驱动控制台，请点击“是”。 \n否则只会保存可访问的日志。"
+ },
+ "spacedeskConsole.SCRightPanelTroubleshoot::PrivateIncompatibleSoftwareCheck": {
+  "15": "检测到：三星手机 USB 驱动： ",
+  "9": "没有不兼容的驱动软件。\n"
+ },
+ "spacedeskConsole.MainWindow/<>c__DisplayClass49_0::<NewVersionCheck_>b__0": {
+  "0": "线上版本: ",
+  "1": "-- 本地版本: ",
+  "2": "更新到新版本 "
+ },
+ "spacedeskConsole.SCClient::ClipPrefix": {
+  "2": "视频墙"
+ },
+ "spacedeskConsole.SCClientManager::DiagConnectionListGet": {
+  "1": "连接数: "
+ },
+ "spacedeskConsole.SCDlgDownloader/<>c__DisplayClass12_0::<DownloadProgressUpdate_>b__0": {
+  "0": "正在下载 \n {0} - 已完成 {1}%..."
+ },
+ "spacedeskConsole.SCDlgDownloader/<DownloadStart_>d__13::MoveNext": {
+  "0": "下载已取消！",
+  "2": "下载错误: "
+ },
+ "spacedeskConsole.SCRightPanelCommunicationInterface/<StatusUpdate_>d__28::MoveNext": {
+  "2": ": 未安装！"
+ },
+ "spacedeskConsole.SCRightPanelDiagnostics::DiagnosticSwitch_Toggle": {
+  "1": "运行时诊断收集 "
+ },
+ "spacedeskConsole.SCRightPanelDiagnostics::PrivateDiagnosticCollectionStart": {
+  "20": "诊断收集已取消！"
+ },
+ "spacedeskConsole.SCRightPanelDiagnostics::PrivateDiagnosticCollectionStop": {
+  "18": "已取消关闭诊断。"
+ },
+ "spacedeskConsole.SCRightPanelDiagnostics::PrivateDiagnosticCollectionSave": {
+  "2": "保存诊断信息"
+ },
+ "spacedeskConsole.SCRightPanelDiagnostics::PrivateFirewallProductsGet": {
+  "0": "安全软件产品：\n",
+  "1": "未检测到第三方杀毒软件！",
+  "3": "未检测到第三方防火墙软件！",
+  "5": "未检测到第三方反间谍软件！"
+ },
+ "spacedeskConsole.SCRightPanelTroubleshoot::PrivateDetachedClientCheck": {
+  "4": "没有已分离的客户端。\n"
+ },
+ "spacedeskConsole.SCRightPanelTroubleshoot::PrivateDriverStatusCheck": {
+  "2": "spacedesk 和 GPU 设备均无错误。\n"
+ },
+ "spacedeskConsole.SCRightPanelTroubleshoot::PrivateSecurityProductCheck": {
+  "4": "\n没有防火墙/杀毒软件"
+ },
+ "spacedeskConsole.SCRightPanelTroubleshoot::PrivateVpnCheck": {
+  "2": "没有活动的 VPN。"
+ },
+ "spacedeskConsole.SCTreeViewManager::PrivateContextMenuShow": {
+  "2": "分配到 ",
+  "7": "清除所有客户端",
+  "8": "清除所有视频墙"
+ },
+ "spacedeskConsole.SCTreeViewManager::PrivateClientConnectionUpdate": {
+  "0": "视频墙"
+ },
+ "spacedeskConsole.SCUtil::DisplayOrientationGet": {
+  "3": "横向（翻转）",
+  "4": "纵向（翻转）",
+  "5": "未知旋转角度"
+ },
+ "spacedeskConsole.SCWndWallPreview::Initialize": {
+  "1": " 视频墙"
+ },
+ "spacedeskConsole.SCNetworkInterface::NetProfileOutputGet": {
+  "0": "网络连接配置文件"
+ },
+ "spacedeskConsole.SCNetworkInterface::StringListGet": {
+  "0": "\n网络适配器接口 \n"
+ }
+}

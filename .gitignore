@@ -1,0 +1,12 @@
+# originals extracted from the installed app - never commit these
+backup/
+build/
+
+# dnlib is fetched on first run, it is a third-party binary
+tools/dnlib/
+
+# local extract / debug artefacts
+strings.json
+*.log
+__pycache__/
+*.pyc

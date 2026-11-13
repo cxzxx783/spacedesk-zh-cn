@@ -1,0 +1,177 @@
+{
+ "pairs": [
+  [
+   "spacedesk Driver Console...",
+   "打开 spacedesk 驱动控制台..."
+  ],
+  [
+   "Windows Display Control Panel...",
+   "打开 Windows 显示控制面板..."
+  ],
+  [
+   "Clear All Display Settings",
+   "清除所有显示器设置"
+  ],
+  [
+   "Hide Connection Window",
+   "隐藏连接窗口"
+  ],
+  [
+   "About",
+   "关于"
+  ],
+  [
+   "Clear Display Settings",
+   "清除显示器设置"
+  ],
+  [
+   "This action will delete all display settings.\nDo you wish to continue?",
+   "该操作将删除所有显示器设置。\n是否继续？"
+  ],
+  [
+   "Input ON",
+   "输入开启"
+  ],
+  [
+   "Input OFF",
+   "输入关闭"
+  ],
+  [
+   "IDENTITY ",
+   "标识 "
+  ],
+  [
+   "ROTATE90 ",
+   "旋转90° "
+  ],
+  [
+   "ROTATE180",
+   "旋转180°"
+  ],
+  [
+   "ROTATE270",
+   "旋转270°"
+  ],
+  [
+   "Reboot Required",
+   "需要重启"
+  ],
+  [
+   " DRIVER for PRIMARY Machine (Server)",
+   " spacedesk 驱动（主控机/服务器）"
+  ],
+  [
+   "Commercial and Non-Commercial",
+   "商业与非商业授权"
+  ],
+  [
+   "spacedesk DRIVER (v2.2.35)",
+   "spacedesk 驱动 (v2.2.35)"
+  ],
+  [
+   "  DRIVER Version: 2.2.35",
+   "  驱动版本: 2.2.35"
+  ],
+  [
+   "Viewer is licensed for private non-commercial use only!\n\nMore info on: https://www.spacedesk.net/licensing/\n",
+   "查看器仅授权个人非商业用途！\n\n详情见: https://www.spacedesk.net/licensing/\n"
+  ],
+  [
+   " Non-Commercial Viewer connected",
+   " 非商业查看器已连接"
+  ],
+  [
+   " Connection Notification",
+   " 连接通知"
+  ],
+  [
+   "spacedesk Notification Application",
+   "spacedesk 通知程序"
+  ],
+  [
+   "spacedesk Driver expired!",
+   "spacedesk 驱动已过期！"
+  ],
+  [
+   "spacedesk Display Driver has expired!\nPlease download the most recent driver version on https://spacedesk.net",
+   "spacedesk 显示驱动已过期！\n请前往 https://spacedesk.net 下载最新驱动版本"
+  ],
+  [
+   "spacedesk Non-Commercial Viewer connected",
+   "spacedesk 非商业查看器已连接"
+  ],
+  [
+   "spacedesk Connection Notification",
+   "spacedesk 连接通知"
+  ],
+  [
+   "Status: ",
+   "状态: "
+  ],
+  [
+   "Connections: ",
+   "连接数: "
+  ],
+  [
+   "  Licensed to: ",
+   "  授权给: "
+  ],
+  [
+   "ON (idle)",
+   "打开（空闲）"
+  ],
+  [
+   "ON (connected)",
+   "打开（已连接）"
+  ],
+  [
+   "Machine Name IPAddress:Port",
+   "计算机名 IP地址:端口"
+  ],
+  [
+   "No remote connection",
+   "无远程连接"
+  ],
+  [
+   "Network Connections (remote)",
+   "网络连接（远程）"
+  ],
+  [
+   " Connection(s) pending...\n\n",
+   " 正在连接...\n\n"
+  ],
+  [
+   "To disable or enable spacedesk USB or network connections, use spacedesk Driver Console.",
+   "如需禁用或启用 spacedesk USB 或网络连接，请使用 spacedesk 驱动控制台。"
+  ],
+  [
+   "Disable spacedesk SERVER - Confirmation",
+   "禁用 spacedesk 服务器 - 确认"
+  ],
+  [
+   "Do you really want to disable spacedesk SERVER? \n\nIn case you want to re-enable it, just search for spacedesk SERVER on Windows Start menu to open the spacedesk SERVER window and click the Settings - ON.",
+   "确定要禁用 spacedesk 服务器吗？\n\n如需重新启用，请在 Windows 开始菜单搜索 spacedesk 服务器，打开其窗口后点击“设置 - 开启”。"
+  ],
+  [
+   "ERROR",
+   "错误"
+  ],
+  [
+   "Computer:",
+   "计算机名:"
+  ],
+  [
+   "Open spacedesk Driver Console...",
+   "打开 spacedesk 驱动控制台..."
+  ],
+  [
+   "&Settings",
+   "设置(&S)"
+  ]
+ ],
+ "short": {
+  "ON": "开",
+  "OFF": "关",
+  "OK": "确定"
+ }
+}
