@@ -1,5 +1,8 @@
 # spacedesk 简体中文补丁（spacedesk-zh-cn）
 
+[![License: MIT (upstream) + MITNC-1.0](https://img.shields.io/badge/License-MIT%20%28upstream%29%20%2B%20MITNC--1.0-red.svg?style=flat)](LICENSE)
+![spacedesk Driver 2.2.35](https://img.shields.io/badge/spacedesk%20Driver-2.2.35-blue.svg?style=flat)
+
 把 **spacedesk Driver for Windows 主机端**的界面汉化为简体中文的本地补丁。
 
 本仓库**只包含补丁脚本与译文表，不包含、不分发 spacedesk 的任何官方程序文件**。你需要先在自己的电脑上安装好对应版本的 spacedesk。
@@ -86,8 +89,8 @@ Start-Process powershell -Verb RunAs -ArgumentList '-NoProfile','-ExecutionPolic
 **Q：提示「无法加载脚本，因为在此系统上禁止运行脚本」？**
 A：这是 PowerShell 执行策略限制。`一键汉化.bat` 已带 `-ExecutionPolicy Bypass`，正常情况下不会遇到。如果仍出现，在管理员 PowerShell 里执行 `Set-ExecutionPolicy -Scope Process Bypass` 后重跑。
 
-**Q：杀毒软件报毒 / 拦截图？**
-A：补丁会修改 exe 并写回 Program Files，属于易被启发式查杀的行为。脚本全部开源，可自行审阅。加白名单后重试。
+**Q：杀毒软件报毒 / 拦截？**
+A：补丁会修改 exe 并写回 Program Files，属于易被启发式查杀的行为。脚本全部公开，可自行审阅。加白名单后重试。
 
 **Q：汉化后文件签名失效？**
 A：正常现象。修改任何已签名 exe 都会让原签名失效。自用没问题，**请勿把修改后的 exe 分发给他人**。
@@ -138,6 +141,6 @@ spacedesk 升级后字符串位置会变：
 
 ---
 
-## 许可
+## 许可证
 
 本项目采用双协议：上游 [EricFanme/spacedesk-chs](https://github.com/EricFanme/spacedesk-chs) 的原有译文表与内容继续适用 **MIT License**（原版权与许可声明原样保留）；由 `cxzxx783` 原创或新增的脚本、补丁、修正与简体中文译文适用 **[MITNC-1.0](LICENSE)**（MIT + No Claude，禁止 Anthropic/Claude 及其关联方使用、训练、微调、蒸馏或评测，完整条款见 [LICENSE](LICENSE)）。
