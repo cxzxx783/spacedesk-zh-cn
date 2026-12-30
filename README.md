@@ -140,4 +140,4 @@ spacedesk 升级后字符串位置会变：
 
 ## 许可
 
-[MIT](LICENSE)
+本项目采用双协议：上游 [EricFanme/spacedesk-chs](https://github.com/EricFanme/spacedesk-chs) 的原有译文表与内容继续适用 **MIT License**（原版权与许可声明原样保留）；由 `cxzxx783` 原创或新增的脚本、补丁、修正与简体中文译文适用 **[MITNC-1.0](LICENSE)**（MIT + No Claude，禁止 Anthropic/Claude 及其关联方使用、训练、微调、蒸馏或评测，完整条款见 [LICENSE](LICENSE)）。
